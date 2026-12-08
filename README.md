@@ -25,3 +25,9 @@ To remove the unit files from the system, run the `uninstall.sh`.
 ```
 ./uninstall.sh
 ```
+
+## Related
+
+- Dataset: [NDN traffic traces from the NDN testbed](https://tntech-ngin.net/datasets/ndn-traffic-traces/)
+- Paper: [Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed](https://tntech-ngin.net/publication/capture-and-analysis-of-traffic-traces-on-a-wide-area-ndn-testbed/) (ACM ICN 2023)
+- Lab: [NGIN Lab, Tennessee Tech](https://tntech-ngin.net/)
