@@ -1,0 +1,34 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "grants": [
+    {
+      "id": "10.13039/100000001::2126148"
+    }
+  ],
+  "keywords": [
+    "Named Data Networking",
+    "NDN",
+    "information-centric networking"
+  ],
+  "title": "NDN traffic traces: capture scripts",
+  "description": "Configuration and systemd unit files used to capture daily Named Data Networking (NDN) traffic traces on routers of the NDN testbed with ndntdump. Companion to the paper \"Capture and Analysis of Traffic Traces on a Wide-Area NDN Testbed\" (ACM ICN 2023, doi:10.1145/3623565.3623707). Supported by NSF award 2126148.",
+  "license": "0BSD",
+  "creators": [
+    {
+      "name": "Timilsina, Sankalpa",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Shannigrahi, Susmit",
+      "affiliation": "Tennessee Technological University"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1145/3623565.3623707",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
